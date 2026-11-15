@@ -32,12 +32,8 @@ MODELS_DIR = BASE_DIR / "models"
 MODELS_DIR.mkdir(exist_ok=True)
 
 MODEL_ARTIFACT_PATHS: Dict[str, Path] = {
-    "Logistic Regression": MODELS_DIR / "logistic_regression.joblib",
-    "Random Forest": MODELS_DIR / "random_forest.joblib",
     "XGBoost": MODELS_DIR / "xgboost.joblib",
-    "PlainMLP": MODELS_DIR / "plainmlp.pt",
     "RealMLP": MODELS_DIR / "realmlp.joblib",
-    "TabMmini": MODELS_DIR / "tabmmini.pt",
 }
 
 PREPROCESSOR_PATH = MODELS_DIR / "preprocessor.joblib"
